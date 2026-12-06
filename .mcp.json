@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vesk": {
+      "type": "http",
+      "url": "https://www.vesk.app/mcp",
+      "oauth": {
+        "clientId": "b6d3b5fc-1f48-4b11-84bd-8c4452f9f81d",
+        "callbackPort": 8080
+      }
+    }
+  }
+}
