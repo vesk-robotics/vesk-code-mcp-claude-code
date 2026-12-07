@@ -1,11 +1,12 @@
 {
   "name": "vesk-code-mcp",
-  "version": "0.1.0-rc.2",
+  "version": "0.1.0-rc.3",
   "description": "Browse ROS 2 checks and review Hosted run evidence through Vesk Code MCP.",
   "author": {
     "name": "Vesk Robotics",
     "url": "https://www.vesk.app"
   },
   "homepage": "https://www.vesk.app/#install",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.vesk.app/privacy"
 }
